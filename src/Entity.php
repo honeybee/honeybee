@@ -35,7 +35,7 @@ abstract class Entity extends BaseEntity implements ResourceInterface, ScopeKeyI
     }
 
     /**
-     * Return the 'honeybee' scope that adresses the current entity.
+     * Return the 'honeybee' scope that addresses the current entity.
      *
      * @return string
      */
